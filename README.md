@@ -33,6 +33,5 @@ I work mostly in the Node.js ecosystem — APIs, authentication, databases, and 
 
 ---
 
-- 📧 your@email.com  
-- 💼 [linkedin.com/in/yourname](https://linkedin.com/in/yourname)  
-- 🐦 [@yourhandle](https://twitter.com/yourhandle)
+- 📧 nikhiln22gupta@gmail.com  
+- 💼 https://www.linkedin.com/in/nikhil-gupta-888035250/  
