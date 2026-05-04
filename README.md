@@ -15,7 +15,7 @@ I work mostly in the Node.js ecosystem — APIs, authentication, databases, and 
 
 ## 🚀 Projects
 
-### [subscription-reminder-api](https://github.com/yourusername/subscription-reminder-api)
+### [Subscription-reminder-api](https://github.com/yourusername/subscription-reminder-api)
 > A REST API that tracks active subscriptions and fires automated reminders before renewal dates — so users never get surprise charges.  
 `Node.js` `Express` `MongoDB`
 
