@@ -15,17 +15,17 @@ I work mostly in the Node.js ecosystem — APIs, authentication, databases, and 
 
 ## 🚀 Projects
 
-### [Peer_Link](https://github.com/yourusername/Peer_Link)
-> A peer-to-peer file sharing app that lets users transfer files directly — no cloud storage, no middleman.  
-`Java`
+### [subscription-reminder-api](https://github.com/yourusername/subscription-reminder-api)
+> A REST API that tracks active subscriptions and fires automated reminders before renewal dates — so users never get surprise charges.  
+`Node.js` `Express` `MongoDB`
 
 ### [LMS_Model](https://github.com/yourusername/LMS_Model)
 > A learning management system backend — handles courses, users, and content delivery for educational platforms.  
 `JavaScript`
 
-### [subscription-reminder-api](https://github.com/yourusername/subscription-reminder-api)
-> A REST API that tracks active subscriptions and fires automated reminders before renewal dates — so users never get surprise charges.  
-`Node.js` `Express` `MongoDB`
+### [Peer_Link](https://github.com/yourusername/Peer_Link)
+> A peer-to-peer file sharing app that lets users transfer files directly — no cloud storage, no middleman.  
+`Java`
 
 ### [SortingVisualizer](https://github.com/yourusername/SortingVisualizer)
 > Interactive visualizer for common sorting algorithms — built to understand how they work under the hood.  
